@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux Kernel Updates, Packaging Changes, and Open-Source News (2026-12-01)</title>
+<style>body{font:17px/1.6 system-ui;max-width:42rem;margin:2rem auto;padding:0 1rem}a{color:#0b57d0}</style>
+<body><h1>Linux Kernel Updates, Packaging Changes, and Open-Source News (2026-12-01)</h1><p>This week's updates highlight critical Linux kernel deprecations, architectural improvements, and packaging shifts across major distributions. Administrators and self-hosters should review their legacy deployments and note upcoming changes to system tooling.</p>
+<h3><a href="https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL">Linux 5.10 LTS &amp; 5.15 LTS Kernels Reach End Of Life</a></h3>
+<p>The Linux 5.10 and 5.15 LTS kernels have officially reached end-of-life status. Systems relying on these 2020 and 2021 releases will no longer receive upstream maintenance. Practitioners still hosting infrastructure on these branches should plan their upgrades to supported releases.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG">Linux PCIe Initialization ~20% Faster At Boot With Pending Patch</a></h3>
+<p>A pending Linux kernel patch shifts PCIe configuration space access from serialized IO-based methods to memory-mapped MMCONFIG. This change reduces PCIe initialization time by approximately 20% at boot. System administrators managing dense PCIe configurations will benefit from reduced boot times.
+<em>via Phoronix</em></p>
+<h3><a href="https://lwn.net/Articles/1108358/">[$] DNF4 and modularity slated to go away in Fedora 46</a></h3>
+<p>The Fedora Project is actively planning the total removal of legacy DNF4 components and modularity by Fedora 46, following the switch to DNF5. Remaining build, release, and packaging tools must be ported over before the older stack is dropped. System operators building packages or managing Fedora automation should prepare to retire any residual DNF4 dependencies.
+<em>via LWN.net</em></p>
+<h3><a href="https://lwn.net/Articles/1110588/">A new approach to Raspberry Pi OS releases</a></h3>
+<p>Raspberry Pi has transitioned to updating its operating system installation images on a daily basis and moved browser installation to a post-install option. This adjustment was introduced to keep pace with an influx of LLM-discovered security vulnerabilities and reduce the image footprint. Edge and homelab practitioners deploying Pis should adapt their imaging routines to take advantage of these fresher builds.
+<em>via LWN.net</em></p>
+<h3><a href="https://lwn.net/Articles/1110585/">code.opensuse.org shutting down</a></h3>
+<p>The code.opensuse.org forge system is scheduled to shut down on December 7 due to long-standing policy violations and maintenance concerns. The openSUSE project cited stability and security issues alongside limited community usefulness for the closure. Anyone hosting active projects, code, or mirrors on this forge must migrate their repositories immediately.
+<em>via LWN.net</em></p>
+<h3><a href="https://lwn.net/Articles/1109665/">Three stable kernels for Monday</a></h3>
+<p>Greg Kroah-Hartman released maintenance updates 7.3.7, 6.18.66, and 6.12.120 for the Linux stable branches. Each update incorporates more than 800 patches across the kernel tree. Linux operators running these branches are advised to apply the updates to ensure stability and security.
+<em>via LWN.net</em></p>
+<h3><a href="https://www.phoronix.com/news/FreeRDP-3.34-Released">FreeRDP 3.34 Adds Experimental AV2 &amp; HEVC Codec Support</a></h3>
+<p>FreeRDP 3.34 has been released, introducing experimental support for the AV2 and HEVC codecs. The open-source remote desktop client and server software continues to modernize its cross-platform feature set. Self-hosters using FreeRDP for graphical remote access can test these new codecs for improved streaming efficiency.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-7.5-Slab-Tiny">Linux 7.5 To Introduce "slab_tiny" Boot Option For Systems With Extremely Limited RAM</a></h3>
+<p>The Linux 7.5 kernel cycle is slated to introduce a "slab_tiny" boot option as an alternative to the existing CONFIG_SLUB_TINY compile-time configuration. This flag is aimed at deployments running on hardware with extremely limited RAM. Embedded developers and low-spec appliance operators can use this runtime switch without having to maintain a custom kernel build.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc">Linux Overhauls Documentation For Reporting Kernel Security Bugs</a></h3>
+<p>Linux maintainers have overhauled the official documentation regarding the reporting of kernel security bugs. The revised documentation landed right before the 7.4-rc5 testing release to clarify reporting paths. Security researchers and systems engineers dealing with upstream kernel vulnerabilities should consult the new guidelines when submitting issues.
+<em>via Phoronix</em></p>
+<h3><a href="https://lwn.net/Articles/1109662/">Pop!_OS 26.04 LTS released</a></h3>
+<p>System76 has launched Pop!_OS 26.04 LTS based on Ubuntu 26.04 LTS, featuring drawing tablet support, automatic updates, and updated COSMIC applications. Upgrades for users on the previous 24.04 LTS release will be made available in December. Workstation users running the distribution can prepare for the new desktop environment and platform updates.
+<em>via LWN.net</em></p><hr><p><a href="https://farvexer.github.io/signaldesk-site/">Archive</a></p></body></html>
