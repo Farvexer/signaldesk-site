@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux Kernel Updates, systemd Varlink APIs, and Mastodon 5.0 (2026-12-08)</title>
+<style>body{font:17px/1.6 system-ui;max-width:42rem;margin:2rem auto;padding:0 1rem}a{color:#0b57d0}</style>
+<body><h1>Linux Kernel Updates, systemd Varlink APIs, and Mastodon 5.0 (2026-12-08)</h1><p>This week's updates highlight major kernel performance work, network stack upgrades, and evolving system architectures. We also track crucial releases across self-hosted infrastructure and open-source operating systems.</p>
+<h3><a href="https://lwn.net/Articles/1107815/">[$] A native API for Linux configuration: varlink + systemd</a></h3>
+<p>Lennart Poettering presented on systemd's adoption of the minimal varlink IPC mechanism for Linux remote-access APIs. Varlink is effectively replacing D-Bus in systemd, meaning existing D-Bus interfaces will be maintained while new systemd features will likely be exclusive to varlink.
+<em>via LWN.net</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-7.5-Zlib-Update">Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s</a></h3>
+<p>Linux 7.5 is updating its in-tree Zlib DEFLATE code, replacing an ancient implementation based on Zlib 1.1.3 from 1998 with upstream code. This core compression logic directly impacts key subsystems including Btrfs, F2FS, crash diagnostics, and the Crypto API.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets">BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput</a></h3>
+<p>Linux 7.5 will extend BIG TCP support to IP tunnels, enabling larger TSO and GRO packet handling across tunneled traffic. Network practitioners can expect higher throughput and reduced processing overhead for encapsulated connections.
+<em>via Phoronix</em></p>
+<h3><a href="https://lwn.net/Articles/1111126/">Mastodon 5.0 released</a></h3>
+<p>Mastodon 5.0 is now available for self-hosters and fediverse operators. The major release consolidates moderation tools into a single page, introduces interface updates, and includes a performance fix to reduce federation notification spikes when accounts are deleted.
+<em>via LWN.net</em></p>
+<h3><a href="https://lwn.net/Articles/1111447/">NixOS 26.11 released</a></h3>
+<p>NixOS 26.11 has been released, featuring GCC 16 and GNOME 51 desktop components. The update expands the ecosystem by introducing 8,486 new packages alongside version upgrades for 23,965 existing packages.
+<em>via LWN.net</em></p>
+<h3><a href="https://www.phoronix.com/news/FreeBSD-16-pkgbase">FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase</a></h3>
+<p>FreeBSD 16.0 will mandate pkgbase as the only supported method for base system installations, moving away from distribution sets. Administrators will see unified security and release management workflows through package-managed core utilities.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64">Faster MD RAID6 Is On The Way For Linux x86_64 Systems</a></h3>
+<p>Reworked assembly code in the Linux MD RAID6 driver is set to deliver modest performance gains on x86_64 machines. Storage maintainers running software RAID6 arrays will benefit from improved operational speed without architectural alterations.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT">Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection</a></h3>
+<p>Linux 7.5 includes guest support for AMD Enhanced SMT Protection (ESMTP) on Zen 5+ EPYC processors running SEV-SNP. This allows virtualized deployments to ensure CPU core sibling threads execute either host idle loops or authorized guest vCPUs.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source">AMD's FastFlowLM NPU Backend For Ryzen AI Now "Fully Open-Source"</a></h3>
+<p>AMD's FastFlowLM local inference runtime for Ryzen AI NPUs on Linux has removed non-open-source blobs to become fully open source. Self-hosters looking to run local machine learning workloads can now leverage AMD NPUs on a transparent software stack.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/QEMU-AI-Changes">QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures</a></h3>
+<p>QEMU has adjusted project policies to accept AI-assisted code contributions after previously banning them. The project is simultaneously narrowing the scope of accepted security disclosures to handle an influx of bug reports.
+<em>via Phoronix</em></p><hr><p><a href="https://farvexer.github.io/signaldesk-site/">Archive</a></p></body></html>
