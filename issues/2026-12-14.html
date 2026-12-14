@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux, Kernel and Infrastructure Updates (2026-12-14)</title>
+<style>body{font:17px/1.6 system-ui;max-width:42rem;margin:2rem auto;padding:0 1rem}a{color:#0b57d0}</style>
+<body><h1>Linux, Kernel and Infrastructure Updates (2026-12-14)</h1><p>This week's updates highlight critical security fixes across core infrastructure alongside networking and filesystem improvements in the Linux kernel. Practitioners will find significant developments ranging from Home Assistant vulnerability patches to major mainline kernel driver updates.</p>
+<h3><a href="https://lwn.net/Articles/1113166/">A critical Home Assistant bug</a></h3>
+<p>Home Assistant 2026.12.2 was released to address a critical bug in the orjson module that allows remote attackers to bypass authentication. Remote access via Nabu Casa has been disabled for unpatched deployments, though no update appears available for systems using manual install methods.
+<em>via LWN.net</em></p>
+<h3><a href="https://lwn.net/Articles/1112900/">OpenWrt changes its security policy</a></h3>
+<p>The OpenWrt project updated its support policy to only maintain the current release until the subsequent major version debuts, ending support for previous branches. Organizations relying on older installations will need to manage their own maintenance or help fund a commercial LTS-style initiative.
+<em>via LWN.net</em></p>
+<h3><a href="https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames">Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance</a></h3>
+<p>The upcoming Linux 7.5 kernel adds jumbo frames support to the Broadcom GENET Ethernet driver used by the Raspberry Pi 4. This change allows network payloads larger than the standard MTU, boosting efficiency and data transfer performance on these devices.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-7.5-DRBD">Distributed Replicated Block Device "DRBD" Being Revived In Linux 7.5</a></h3>
+<p>Distributed Replicated Block Device (DRBD) code in the mainline Linux kernel is receiving a major update in version 7.5. This revival brings the in-tree network block storage mirroring driver back in sync with modern out-of-tree development after more than a decade of divergence.
+<em>via Phoronix</em></p>
+<h3><a href="https://lwn.net/Articles/1113853/">Five stable kernels for Monday</a></h3>
+<p>Greg Kroah-Hartman announced the release of stable kernel versions 7.3.9, 6.18.68, 6.12.122, 6.6.165, and 6.1.195. Each release provides an extensive collection of critical fixes, and operators are encouraged to upgrade their running systems.
+<em>via LWN.net</em></p>
+<h3><a href="https://www.phoronix.com/news/systemd-263-rc3">Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace</a></h3>
+<p>Systemd 263-rc3 incorporates a behavioral change designed to tighten naming rules across the network. The new restrictions prevent local machines from hijacking or shadowing existing domain names within the global DNS namespace.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Bcachefs-100p-Rust">Bcachefs Now "100% Rust" With Conversion Complete From C</a></h3>
+<p>The Bcachefs file system implementation has reached a complete migration milestone, transitioning fully from C to Rust. Developers tracking modern Linux filesystems will see this as the completion of a major architectural rewrite spearheaded by maintainer Kent Overstreet.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Intel-coretemp-New-Maintainers">Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver</a></h3>
+<p>The Intel coretemp CPU temperature monitoring driver has new non-Intel maintainers after being orphaned since August 2025. This step ensures that Linux hardware monitoring for Intel processor temperatures continues to be officially maintained in the kernel.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Linux-NANA-waitid-batch">NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()</a></h3>
+<p>Kernel developers have received a proposal for the Notification Aggregator for Nested Activity (NANA) alongside a new waitid_batch() system call. The proposed interface aims to replace standard waitid() calls to achieve up to a 128-fold reduction in system calls during process handling.
+<em>via Phoronix</em></p>
+<h3><a href="https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview">Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS</a></h3>
+<p>Canonical is preparing post-quantum cryptography packages for Ubuntu 24.04 LTS to update its security stack against future cryptographic threats. Administrators can test these early post-quantum implementations directly using a newly provided PPA archive.
+<em>via Phoronix</em></p><hr><p><a href="https://farvexer.github.io/signaldesk-site/">Archive</a></p></body></html>
